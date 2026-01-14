@@ -1,0 +1,3 @@
+Program ini adalah aplikasi sederhana dalam bahasa C yang dirancang untuk mengelola data mahasiswa. Pengguna diminta memasukkan jumlah mahasiswa, lalu untuk setiap mahasiswa, program menerima input NIM, nilai tugas, UTS, dan UAS. Data ini disimpan dalam array untuk memudahkan pengolahan, dengan batas maksimal 30 mahasiswa.
+
+Setelah semua data dimasukkan, program menghitung rata-rata nilai setiap mahasiswa dengan rumus (tugas + UTS + UAS) / 3. Hasilnya ditampilkan dalam format daftar yang jelas, menunjukkan NIM, ketiga nilai, dan rata-rata. Program ini berguna untuk tugas administrasi dasar dan mengajarkan konsep pemrograman seperti loop, array, dan input-output.
